@@ -8,7 +8,6 @@ def root():
     return FileResponse("templates/index.html")
  
 @app.post("/hello")
-#def hello(name = Body(embed=True)):
 def hello(data = Body()):
     name = data["name"]
     age = data["age"]
